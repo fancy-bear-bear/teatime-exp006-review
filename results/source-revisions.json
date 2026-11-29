@@ -1,0 +1,10 @@
+{
+  "tag": "teatime-full-2026-11-18",
+  "revision": "2e91cc37c7282adc30c8068b9427d2ebd04915bd",
+  "submodules": {
+    "submodules/langsplat-rasterization": "54a37482ce9ef10413df7e2545211a191c644598",
+    "submodules/langsplat-rasterization/third_party/glm": "adf31f555e73e2bd6fda373bb5d8740f9c6c17c0",
+    "submodules/segment-anything-langsplat": "e5dbe4b5616e24f02f15ce5a439a5edf228b3a75",
+    "submodules/simple-knn": "44f764299fa305faf6ec5ebd99939e0508331503"
+  }
+}

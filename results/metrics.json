@@ -1,0 +1,368 @@
+{
+  "scope": "independently retrained native-scene AE and language fields, independently trained RGB initialization",
+  "protocol": "original metric functions; threshold .4; 30px mean filter",
+  "mean_filter_size": 30,
+  "profile_source": "released code",
+  "decoder_batch": 8192,
+  "mask_smooth": "bit-exact vectorization of original clipped neighborhoods",
+  "ae_checkpoint": "../autoencoder/ckpt/teatime-original-177/best_ckpt.pth",
+  "mean_iou": 0.6161087333220897,
+  "localization_accuracy": 0.8813559322033898,
+  "query_view_pairs": 59,
+  "rows": [
+    {
+      "frame": 2,
+      "query": "stuffed bear",
+      "iou": 0.9463839992700873,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "coffee mug",
+      "iou": 0.7670289855072464,
+      "chosen_level": 2
+    },
+    {
+      "frame": 2,
+      "query": "bag of cookies",
+      "iou": 0.9030659078391775,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "sheep",
+      "iou": 0.8990935151468196,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "apple",
+      "iou": 0.7289537712895378,
+      "chosen_level": 1
+    },
+    {
+      "frame": 2,
+      "query": "paper napkin",
+      "iou": 0.8866785079928952,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "plate",
+      "iou": 0.5824254587155964,
+      "chosen_level": 1
+    },
+    {
+      "frame": 2,
+      "query": "tea in a glass",
+      "iou": 0.699970614163973,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "bear nose",
+      "iou": 0.06220578986487774,
+      "chosen_level": 2
+    },
+    {
+      "frame": 2,
+      "query": "three cookies",
+      "iou": 0.5399361022364217,
+      "chosen_level": 3
+    },
+    {
+      "frame": 2,
+      "query": "coffee",
+      "iou": 0.5143343051506317,
+      "chosen_level": 2
+    },
+    {
+      "frame": 25,
+      "query": "stuffed bear",
+      "iou": 0.9213378336913164,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "sheep",
+      "iou": 0.9768034252886022,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "bag of cookies",
+      "iou": 0.23993598424227502,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "tea in a glass",
+      "iou": 0.6958762886597938,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "coffee mug",
+      "iou": 0.7150201983106867,
+      "chosen_level": 2
+    },
+    {
+      "frame": 25,
+      "query": "plate",
+      "iou": 0.9419581786202853,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "three cookies",
+      "iou": 0.8484155504737014,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "hooves",
+      "iou": 0.0033794647816503248,
+      "chosen_level": 2
+    },
+    {
+      "frame": 25,
+      "query": "paper napkin",
+      "iou": 0.6589506172839507,
+      "chosen_level": 3
+    },
+    {
+      "frame": 25,
+      "query": "coffee",
+      "iou": 0.5532150776053215,
+      "chosen_level": 2
+    },
+    {
+      "frame": 25,
+      "query": "bear nose",
+      "iou": 0.055209728873526126,
+      "chosen_level": 2
+    },
+    {
+      "frame": 43,
+      "query": "tea in a glass",
+      "iou": 0.7839442965390129,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "hooves",
+      "iou": 0.13765979425816727,
+      "chosen_level": 2
+    },
+    {
+      "frame": 43,
+      "query": "stuffed bear",
+      "iou": 0.32074290075738304,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "bag of cookies",
+      "iou": 0.14292852012615934,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "paper napkin",
+      "iou": 0.7392212725546059,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "plate",
+      "iou": 0.945952019776392,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "apple",
+      "iou": 0.07032135061203061,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "coffee mug",
+      "iou": 0.7051936729356084,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "coffee",
+      "iou": 0.40833162533306006,
+      "chosen_level": 3
+    },
+    {
+      "frame": 43,
+      "query": "three cookies",
+      "iou": 0.8049368431202392,
+      "chosen_level": 3
+    },
+    {
+      "frame": 107,
+      "query": "stuffed bear",
+      "iou": 0.8752284226097983,
+      "chosen_level": 3
+    },
+    {
+      "frame": 107,
+      "query": "sheep",
+      "iou": 0.6549501688493534,
+      "chosen_level": 3
+    },
+    {
+      "frame": 107,
+      "query": "apple",
+      "iou": 0.7959697732997482,
+      "chosen_level": 1
+    },
+    {
+      "frame": 107,
+      "query": "bag of cookies",
+      "iou": 0.41943679864492905,
+      "chosen_level": 3
+    },
+    {
+      "frame": 107,
+      "query": "coffee mug",
+      "iou": 0.6745036572622779,
+      "chosen_level": 2
+    },
+    {
+      "frame": 107,
+      "query": "tea in a glass",
+      "iou": 0.6736842105263158,
+      "chosen_level": 3
+    },
+    {
+      "frame": 107,
+      "query": "bear nose",
+      "iou": 0.13909554000073296,
+      "chosen_level": 2
+    },
+    {
+      "frame": 107,
+      "query": "plate",
+      "iou": 0.6207532517957678,
+      "chosen_level": 1
+    },
+    {
+      "frame": 107,
+      "query": "three cookies",
+      "iou": 0.7046052631578947,
+      "chosen_level": 2
+    },
+    {
+      "frame": 107,
+      "query": "dall-e brand",
+      "iou": 0.012041773231031543,
+      "chosen_level": 1
+    },
+    {
+      "frame": 107,
+      "query": "paper napkin",
+      "iou": 0.8695035460992908,
+      "chosen_level": 3
+    },
+    {
+      "frame": 129,
+      "query": "tea in a glass",
+      "iou": 0.7317831753554502,
+      "chosen_level": 3
+    },
+    {
+      "frame": 129,
+      "query": "apple",
+      "iou": 0.45221707478491063,
+      "chosen_level": 1
+    },
+    {
+      "frame": 129,
+      "query": "yellow pouf",
+      "iou": 0.5129679379346708,
+      "chosen_level": 1
+    },
+    {
+      "frame": 129,
+      "query": "sheep",
+      "iou": 0.8933017338156417,
+      "chosen_level": 3
+    },
+    {
+      "frame": 129,
+      "query": "three cookies",
+      "iou": 0.9399752475247525,
+      "chosen_level": 3
+    },
+    {
+      "frame": 129,
+      "query": "plate",
+      "iou": 0.9297280202403542,
+      "chosen_level": 1
+    },
+    {
+      "frame": 129,
+      "query": "dall-e brand",
+      "iou": 0.05032527310666503,
+      "chosen_level": 1
+    },
+    {
+      "frame": 140,
+      "query": "tea in a glass",
+      "iou": 0.7907888436677041,
+      "chosen_level": 3
+    },
+    {
+      "frame": 140,
+      "query": "paper napkin",
+      "iou": 0.7889507337044023,
+      "chosen_level": 3
+    },
+    {
+      "frame": 140,
+      "query": "apple",
+      "iou": 0.7072481957954189,
+      "chosen_level": 3
+    },
+    {
+      "frame": 140,
+      "query": "stuffed bear",
+      "iou": 0.4725217922511219,
+      "chosen_level": 3
+    },
+    {
+      "frame": 140,
+      "query": "bag of cookies",
+      "iou": 0.7954545454545454,
+      "chosen_level": 3
+    },
+    {
+      "frame": 140,
+      "query": "plate",
+      "iou": 0.9527167150559933,
+      "chosen_level": 2
+    },
+    {
+      "frame": 140,
+      "query": "coffee mug",
+      "iou": 0.7981702632865424,
+      "chosen_level": 2
+    },
+    {
+      "frame": 140,
+      "query": "coffee",
+      "iou": 0.30294920235096556,
+      "chosen_level": 2
+    },
+    {
+      "frame": 140,
+      "query": "three cookies",
+      "iou": 0.5921325051759835,
+      "chosen_level": 2
+    }
+  ]
+}
